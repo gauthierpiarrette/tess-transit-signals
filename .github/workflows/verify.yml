@@ -1,0 +1,49 @@
+name: Verify public research package
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      MPLBACKEND: Agg
+      MPLCONFIGDIR: ${{ github.workspace }}/build/matplotlib
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: supplement/requirements-reproduce.txt
+      - name: Install reference dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Verify release integrity and publication scope
+        run: |
+          python scripts/verify_repository.py
+          python supplement/verify_release.py
+      - name: Run existing synthetic-data tests
+        env:
+          PYTHONPATH: supplement/code/src
+        run: python -m pytest supplement/code/tests -q -p no:cacheprovider
+      - name: Verify an extracted source archive
+        run: |
+          git archive --format=zip HEAD --output "$RUNNER_TEMP/transit-signals-source.zip"
+          python -m zipfile -e "$RUNNER_TEMP/transit-signals-source.zip" "$RUNNER_TEMP/transit-signals-source"
+          python "$RUNNER_TEMP/transit-signals-source/scripts/verify_repository.py"
+          python "$RUNNER_TEMP/transit-signals-source/supplement/verify_release.py"
+      - name: Reproduce photometry and compare numerical results
+        run: |
+          python supplement/reproduce.py --out build/reproduced
+          python scripts/verify_repository.py --reproduced build/reproduced

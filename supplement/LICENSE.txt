@@ -1,0 +1,33 @@
+ORIGINAL REPORT TEXT AND DERIVED DATA
+Copyright 2026 Gauthier Piarrette.
+The original report, documentation, figures and derived data in this supplement
+are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+Full legal terms: https://creativecommons.org/licenses/by/4.0/legalcode
+
+ORIGINAL PROJECT CODE
+Original project Python source, including the reproduction and optional refit
+scripts, is licensed under MIT; see code/LICENSE.txt.
+
+THIRD-PARTY DATA AND SOFTWARE
+The public QLP and TESS-SPOC FITS files are third-party data products, not original
+observations by the author of this report. Their MAST product pages identify
+their authors, dataset DOIs, citations and licensing terms. This document does
+not replace those terms. Preserve attribution and provenance when redistributing:
+https://archive.stsci.edu/hlsp/qlp
+https://archive.stsci.edu/hlsp/tess-spoc
+Catalogue-derived metadata also retain their original provenance and applicable
+terms. Copied Gaia DR3 values, including host and neighbour fields in the JSON
+records and Gaia values in derived tables, retain CC BY-NC 3.0 IGO terms. They
+are not relicensed as CC BY 4.0 or MIT by inclusion in this package; the original-
+work license above covers only the author's own contributions. See:
+https://gaia.aip.de/metadata/gaiadr3/gaia_source/
+https://www.cosmos.esa.int/web/esdc/terms-and-conditions
+https://gaia.aip.de/cms/credit/
+MAST distinguishes public-domain mission data from HLSP products covered by
+CC BY 4.0; retain the applicable product terms and creator credits:
+https://archive.stsci.edu/publishing/data-use
+Python dependencies are not redistributed and retain their own licenses.
+
+These licenses apply to this proposed release; they do not modify the licensing
+of files elsewhere in the author's working repository.

@@ -1,0 +1,66 @@
+[
+  {
+    "tic": 116156680,
+    "source": "QLP",
+    "sector": 2,
+    "depth_ppm": 1873.777964931822,
+    "err_ppm": 468.0360680601335,
+    "n_points": 9
+  },
+  {
+    "tic": 116156680,
+    "source": "QLP",
+    "sector": 29,
+    "depth_ppm": 1753.4858167708167,
+    "err_ppm": 813.0220211964954,
+    "n_points": 27
+  },
+  {
+    "tic": 116156680,
+    "source": "QLP",
+    "sector": 69,
+    "depth_ppm": 2665.5601478270396,
+    "err_ppm": 848.7639798329946,
+    "n_points": 27
+  },
+  {
+    "tic": 116156680,
+    "source": "QLP",
+    "sector": 96,
+    "depth_ppm": 2143.9135157381716,
+    "err_ppm": 412.4684410242698,
+    "n_points": 14
+  },
+  {
+    "tic": 116156680,
+    "source": "QLP",
+    "sector": 105,
+    "depth_ppm": 1862.8621312962723,
+    "err_ppm": 487.90272870147936,
+    "n_points": 23
+  },
+  {
+    "tic": 116156680,
+    "source": "TESS-SPOC (1800 s)",
+    "sector": 2,
+    "depth_ppm": 1949.317683737628,
+    "err_ppm": 430.7075096526349,
+    "n_points": 9
+  },
+  {
+    "tic": 116156680,
+    "source": "TESS-SPOC (600 s)",
+    "sector": 29,
+    "depth_ppm": 2616.8923322498204,
+    "err_ppm": 627.0203588657786,
+    "n_points": 28
+  },
+  {
+    "tic": 116156680,
+    "source": "TESS-SPOC (200 s)",
+    "sector": 69,
+    "depth_ppm": 3874.8855063112096,
+    "err_ppm": 934.2306161199242,
+    "n_points": 80
+  }
+]

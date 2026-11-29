@@ -1,0 +1,642 @@
+{
+  "tic": 116156680,
+  "ra": 7.61186700657,
+  "dec": -37.33745173017,
+  "sectors": [
+    2,
+    29,
+    69,
+    96,
+    105
+  ],
+  "errors": [],
+  "code": "a882f422e29c",
+  "seed": 7,
+  "search": {
+    "period": 11.46734877,
+    "t0": 1364.25882365,
+    "duration": 0.09625043,
+    "depth_ppm": 2294.83517754
+  },
+  "star": {
+    "tmag": 12.866,
+    "teff": 3538.0,
+    "rad": 0.429,
+    "mass": 0.424,
+    "filled": [],
+    "rho_tic": 5.370243523698461,
+    "rho_gaia": null,
+    "gaia": {
+      "phot_g_mean_mag": 13.979054,
+      "bp_rp": 2.3128233,
+      "parallax": 12.424888084448847,
+      "ruwe": 1.0301753,
+      "astrometric_excess_noise": 0.0,
+      "astrometric_excess_noise_sig": 2.0673751e-15,
+      "ipd_frac_multi_peak": 1.0,
+      "radial_velocity": 8.130083,
+      "radial_velocity_error": 1.6751537,
+      "rv_nb_transits": 20.0,
+      "teff_gspphot": 3378.2036,
+      "radius_flame": 0.4948467,
+      "radius_flame_lower": 0.45065987,
+      "radius_flame_upper": 0.53903353,
+      "mass_flame": null,
+      "mass_flame_lower": null,
+      "mass_flame_upper": null,
+      "lum_flame": 0.028731357
+    },
+    "rho_reference": 5.370243523698461,
+    "rho_ln_sigma": 0.3
+  },
+  "fit_free": {
+    "density_prior": false,
+    "beta": 1.0190835395559963,
+    "n_points": 647,
+    "chi2": 693.8366098421805,
+    "chi2_white": 720.5710090656517,
+    "tref": 3199.0346268499998,
+    "autocorr_steps": 2365.1661287003603,
+    "t0": {
+      "median": 3199.038689596121,
+      "minus": 0.004778364221238007,
+      "plus": 0.004882033963895083
+    },
+    "period": {
+      "median": 11.46744104870817,
+      "minus": 5.8877008321189805e-05,
+      "plus": 5.847541154935243e-05
+    },
+    "k": {
+      "median": 0.06644448152686956,
+      "minus": 0.02189975314700858,
+      "plus": 0.34706634123523916
+    },
+    "b": {
+      "median": 0.9635934647837645,
+      "minus": 0.6179555083514602,
+      "plus": 0.39473601952047166
+    },
+    "rho": {
+      "median": 0.5479993209185827,
+      "minus": 0.4116779337863884,
+      "plus": 5.754071307643004
+    },
+    "a_rs": {
+      "median": 17.513003303875358,
+      "minus": 6.498801362897442,
+      "plus": 22.016879172824474
+    },
+    "t14_hours": {
+      "median": 2.491153305959711,
+      "minus": 0.4567851667169922,
+      "plus": 0.6535073203744837
+    },
+    "t23_hours": {
+      "median": 0.0,
+      "minus": 0.0,
+      "plus": 2.0052997184061114
+    },
+    "depth_ppm": {
+      "median": 4414.8691258142535,
+      "minus": 2430.6362992764243,
+      "plus": 166576.3314155818
+    },
+    "rp_rjup": {
+      "median": 0.2773790661375881,
+      "minus": 0.09142268758774882,
+      "plus": 1.448862801054288
+    },
+    "rp_rearth": {
+      "median": 3.10986086893545,
+      "minus": 1.0249938563172751,
+      "plus": 16.24405832854001
+    },
+    "rho_ratio": {
+      "median": 0.10204366310397378,
+      "minus": 0.07665908109561256,
+      "plus": 1.071473068632873
+    },
+    "rho_catalog": 5.370243523698461,
+    "rho_catalog_ln_sigma": 0.3,
+    "rho_tension_sigma": 1.3222050029586927,
+    "n_walkers_kept": 36,
+    "p_grazing": 0.5162777777777777,
+    "k_upper95": 0.5407303846858499,
+    "rp_rjup_upper95": 2.2573325231791643,
+    "rp_rjup_lower05": 0.17208001996768638,
+    "best": {
+      "t0": 3199.0370420226054,
+      "period": 11.46737578892847,
+      "k": 0.04486676554871424,
+      "b": 0.4670263555897173,
+      "rho": 4.150489866748616,
+      "u1": 0.2936026993412798,
+      "u2": 0.28548527637692256
+    }
+  },
+  "fit_prior": {
+    "density_prior": true,
+    "beta": 1.0190835395559963,
+    "n_points": 647,
+    "chi2": 693.7557748970585,
+    "chi2_white": 720.487059448194,
+    "tref": 3199.0346268499998,
+    "autocorr_steps": 108.59448536603651,
+    "t0": {
+      "median": 3199.0388274519632,
+      "minus": 0.003937950055842521,
+      "plus": 0.00426352190788748
+    },
+    "period": {
+      "median": 11.467416277552019,
+      "minus": 5.1479966808543054e-05,
+      "plus": 5.133089477205033e-05
+    },
+    "k": {
+      "median": 0.04500235443077227,
+      "minus": 0.0035556123787443203,
+      "plus": 0.0037368912869834986
+    },
+    "b": {
+      "median": 0.3737922015676898,
+      "minus": 0.2449509693867882,
+      "plus": 0.2243385214399659
+    },
+    "rho": {
+      "median": 5.498888474002687,
+      "minus": 1.250873529255406,
+      "plus": 1.5667234036557307
+    },
+    "a_rs": {
+      "median": 37.77364122775744,
+      "minus": 3.1139430238527837,
+      "plus": 3.2921329270741495
+    },
+    "t14_hours": {
+      "median": 2.224620888450813,
+      "minus": 0.22953268820892214,
+      "plus": 0.19321486434299473
+    },
+    "t23_hours": {
+      "median": 1.9990831199470613,
+      "minus": 0.260727405880119,
+      "plus": 0.197148003976106
+    },
+    "depth_ppm": {
+      "median": 2025.2119043128641,
+      "minus": 307.37947758309747,
+      "plus": 350.3021688230019
+    },
+    "rp_rjup": {
+      "median": 0.18786678380434746,
+      "minus": 0.014843255880693629,
+      "plus": 0.015600022629750077
+    },
+    "rp_rearth": {
+      "median": 2.1062856965424217,
+      "minus": 0.16641652621351066,
+      "plus": 0.17490108610684763
+    },
+    "rho_ratio": {
+      "median": 1.0239551427670879,
+      "minus": 0.23292677952785545,
+      "plus": 0.2917415936059331
+    },
+    "rho_catalog": 5.370243523698461,
+    "rho_catalog_ln_sigma": 0.3,
+    "rho_tension_sigma": 0.05964782358073841,
+    "n_walkers_kept": 36,
+    "p_grazing": 0.00013194444444444443,
+    "k_upper95": 0.05149311816412807,
+    "rp_rjup_upper95": 0.21496311959485087,
+    "rp_rjup_lower05": 0.16328385070650397,
+    "best": {
+      "t0": 3199.037526860517,
+      "period": 11.467364360622199,
+      "k": 0.04356399268082865,
+      "b": 0.19389550699177005,
+      "rho": 5.394554800734795,
+      "u1": 0.306647776038898,
+      "u2": 0.2954542292176955
+    }
+  },
+  "template": {
+    "model_depth_ppm": 2222.018413493787,
+    "all": {
+      "depth_ppm": 2707.257150184113,
+      "depth_err_ppm": 308.6130045901855,
+      "n": 515
+    },
+    "sectors": {
+      "2": {
+        "depth_ppm": 1764.3727468805214,
+        "depth_err_ppm": 707.0745221325614,
+        "n": 38
+      },
+      "29": {
+        "depth_ppm": 3225.41058281082,
+        "depth_err_ppm": 758.2842023503545,
+        "n": 130
+      },
+      "69": {
+        "depth_ppm": 2575.969507090224,
+        "depth_err_ppm": 716.6776525955594,
+        "n": 134
+      },
+      "96": {
+        "depth_ppm": 3042.332212885093,
+        "depth_err_ppm": 703.2373326171232,
+        "n": 94
+      },
+      "105": {
+        "depth_ppm": 2710.2988412024297,
+        "depth_err_ppm": 604.3262408557292,
+        "n": 119
+      }
+    },
+    "odd": {
+      "depth_ppm": 3485.008938109946,
+      "depth_err_ppm": 593.2464879143515,
+      "n": 152
+    },
+    "even": {
+      "depth_ppm": 2404.285039815287,
+      "depth_err_ppm": 361.4135719809888,
+      "n": 363
+    },
+    "odd_even_diff_ppm": 1080.7238982946592,
+    "odd_even_sigma": 1.5557455623561367,
+    "secondary": {
+      "depth_ppm": 156.58769367561916,
+      "depth_err_ppm": 354.1367029268729,
+      "n": 378
+    },
+    "control_depths_ppm": [
+      543.0465865510519,
+      -224.1477726287531,
+      -321.5410070618269,
+      -321.469551695963,
+      -229.30679150241087,
+      247.3416713375543,
+      -137.3519655435004,
+      327.8976766534837
+    ],
+    "control_rms_ppm": 314.6456472827246
+  },
+  "transits": {
+    "n_seen": 1,
+    "missing": [],
+    "aliases": null
+  },
+  "ephemeris": {
+    "period": 11.467364360622199,
+    "t0": 3199.037526860517
+  },
+  "phase": {},
+  "localisation": {
+    "sectors": [
+      {
+        "sector": 2,
+        "camera": 2,
+        "ccd": 3,
+        "n_transits": 2,
+        "peak_pixel": [
+          8,
+          8
+        ],
+        "target_pixel": [
+          7.5147261683465025,
+          7.736956065628528
+        ],
+        "peak_snr": 1.6627283883289816,
+        "amp_snr": 3.7795034029509353,
+        "ref_amp": 840.0463970297877,
+        "east": 10.76680398676273,
+        "north": -8.805618340934984,
+        "east_err": 6.144720555873864,
+        "north_err": 7.359345031438887,
+        "offset_arcsec": 13.909097111444021,
+        "catalog_east": 1.930704152731457,
+        "catalog_north": 1.3110819077951419,
+        "psf_sigma_pix": 0.580166308972002,
+        "depth_pixel_ppm": 2257.0952489921497,
+        "source_xy": [
+          7.207208020278344,
+          8.371217972736552
+        ],
+        "ref_xy": [
+          7.402490973857766,
+          7.734363543893943
+        ]
+      },
+      {
+        "sector": 29,
+        "camera": 2,
+        "ccd": 3,
+        "n_transits": 2,
+        "peak_pixel": [
+          9,
+          8
+        ],
+        "target_pixel": [
+          7.9064561971056175,
+          7.885284319472854
+        ],
+        "peak_snr": 1.0386596502134782,
+        "amp_snr": 3.8446462465445905,
+        "ref_amp": 840.7613980189325,
+        "east": -6.004412652278586,
+        "north": -4.270530767925607,
+        "east_err": 5.151383843108805,
+        "north_err": 5.349331578344093,
+        "offset_arcsec": 7.368202246046347,
+        "catalog_east": 0.5830130350417602,
+        "catalog_north": 1.295253083105763,
+        "psf_sigma_pix": 0.523260434284282,
+        "depth_pixel_ppm": 3659.8715103474337,
+        "source_xy": [
+          8.200666148170797,
+          7.873258835221073
+        ],
+        "ref_xy": [
+          7.850516655855895,
+          7.8465453886147625
+        ]
+      },
+      {
+        "sector": 69,
+        "camera": 2,
+        "ccd": 3,
+        "n_transits": 2,
+        "peak_pixel": [
+          8,
+          7
+        ],
+        "target_pixel": [
+          7.838925248997844,
+          7.746423846390316
+        ],
+        "peak_snr": 1.786169488876237,
+        "amp_snr": 2.9951407581727287,
+        "ref_amp": 832.9130928690612,
+        "east": 3.346251762182236,
+        "north": -0.12664401707809247,
+        "east_err": 13.502323596273158,
+        "north_err": 6.6208792420633475,
+        "offset_arcsec": 3.3486474229111365,
+        "catalog_east": -0.3391390003482953,
+        "catalog_north": 0.6336111517441623,
+        "psf_sigma_pix": 0.5826412031422339,
+        "depth_pixel_ppm": 2439.802649541409,
+        "source_xy": [
+          7.705369471201497,
+          7.804756081785372
+        ],
+        "ref_xy": [
+          7.8356242623458225,
+          7.711735927220323
+        ]
+      },
+      {
+        "sector": 96,
+        "camera": 2,
+        "ccd": 3,
+        "n_transits": 2,
+        "peak_pixel": [
+          7,
+          8
+        ],
+        "target_pixel": [
+          7.707089462064946,
+          7.89663108057136
+        ],
+        "peak_snr": 2.1066169310565743,
+        "amp_snr": 2.607038913833577,
+        "ref_amp": 826.5292281752844,
+        "east": 4.6005939464862795,
+        "north": -5.7700412504800624,
+        "east_err": 3.2176088575133432,
+        "north_err": 5.380032353153016,
+        "offset_arcsec": 7.379623343551331,
+        "catalog_east": 1.9245884529566957,
+        "catalog_north": 3.7323162597516557,
+        "psf_sigma_pix": 0.6753455523859229,
+        "depth_pixel_ppm": 4684.89992939274,
+        "source_xy": [
+          7.511843214224811,
+          8.161838565064812
+        ],
+        "ref_xy": [
+          7.521996430745042,
+          7.802531386946915
+        ]
+      },
+      {
+        "sector": 105,
+        "camera": 3,
+        "ccd": 1,
+        "n_transits": 2,
+        "peak_pixel": [
+          7,
+          7
+        ],
+        "target_pixel": [
+          7.962398727747738,
+          7.14862995501514
+        ],
+        "peak_snr": 1.4685897396097713,
+        "amp_snr": 3.6939649638399814,
+        "ref_amp": 896.7846780069804,
+        "east": -6.833293118084963,
+        "north": 4.020576354943728,
+        "east_err": 15.141484329580429,
+        "north_err": 14.629288947987575,
+        "offset_arcsec": 7.928362319142581,
+        "catalog_east": -1.1897283253494566,
+        "catalog_north": 2.038422050520694,
+        "psf_sigma_pix": 0.7387844864201503,
+        "depth_pixel_ppm": 2547.413321874717,
+        "source_xy": [
+          7.534468182605873,
+          6.8532882598171785
+        ],
+        "ref_xy": [
+          7.843427340644217,
+          7.120888275461182
+        ]
+      }
+    ],
+    "failures": [],
+    "n_used": 3,
+    "east": 0.4243823007251951,
+    "north": -5.045193835190907,
+    "east_err": 5.805937603545837,
+    "north_err": 4.149318604003512,
+    "offset_arcsec": 5.063011077591786,
+    "offset_err": 4.163257751144772,
+    "offset_sigma": 1.218104062684953,
+    "radius_3sigma": 17.417812810637514
+  },
+  "odd_even_images": {
+    "odd_ppm": 3872.2483806204486,
+    "odd_err_ppm": 518.8230640170211,
+    "even_ppm": 2634.956061494593,
+    "even_err_ppm": 373.0858645054151,
+    "diff_ppm": 1237.2923191258556,
+    "sigma": 1.8164472124496551,
+    "n_perm": 5000,
+    "p_value": 0.06798640271945611,
+    "n_odd": 3,
+    "n_even": 7,
+    "per_sector_diff_ppm": {},
+    "relative_diff": 0.38028383159994816,
+    "same_sign_sectors": 0
+  },
+  "sources": {
+    "target": {
+      "dchi2": 113.90770111173828,
+      "n_sectors": 5,
+      "flux_loss_ppm": 2949.199662688242,
+      "snr": 10.397337231586036
+    },
+    "neighbours": [
+      {
+        "source_id": "5003813062219106304",
+        "sep_arcsec": 54.62476544406083,
+        "east": -21.859506710184075,
+        "north": 50.060233381458374,
+        "g_mag": 18.550228,
+        "dmag": 4.571174000000001,
+        "needed_depth": 0.15808018489168718,
+        "bright_enough": true,
+        "dchi2": -2.68487066909168,
+        "n_sectors": 5,
+        "margin": 116.59257178082996,
+        "sigma_from_centroid": 13.030661322535158
+      },
+      {
+        "source_id": "5003813165298319360",
+        "sep_arcsec": 63.40208182678226,
+        "east": 55.84835947306654,
+        "north": 30.013075885972285,
+        "g_mag": 19.202284,
+        "dmag": 5.223229999999999,
+        "needed_depth": 0.2882038879020735,
+        "bright_enough": true,
+        "dchi2": 2.770170268329628,
+        "n_sectors": 5,
+        "margin": 111.13753084340865,
+        "sigma_from_centroid": 12.188640921746657
+      },
+      {
+        "source_id": "5003812752981453952",
+        "sep_arcsec": 66.36022609020145,
+        "east": -3.1235386072450866,
+        "north": -66.28667372339407,
+        "g_mag": 18.467966,
+        "dmag": 4.488912000000001,
+        "needed_depth": 0.14654555000095446,
+        "bright_enough": true,
+        "dchi2": 0.15951534210288298,
+        "n_sectors": 5,
+        "margin": 113.7481857696354,
+        "sigma_from_centroid": 13.89287354427193
+      },
+      {
+        "source_id": "5003812791636572928",
+        "sep_arcsec": 68.20342047763339,
+        "east": 50.96105257028063,
+        "north": -45.32855265478872,
+        "g_mag": 16.424185,
+        "dmag": 2.4451310000000017,
+        "needed_depth": 0.022307979421641894,
+        "bright_enough": true,
+        "dchi2": -1.5985788761943918,
+        "n_sectors": 5,
+        "margin": 115.50627998793267,
+        "sigma_from_centroid": 12.425131372690261
+      },
+      {
+        "source_id": "5003812860356049408",
+        "sep_arcsec": 69.74355986319557,
+        "east": -48.41369766988555,
+        "north": -50.202370664342766,
+        "g_mag": 16.559492,
+        "dmag": 2.580437999999999,
+        "needed_depth": 0.025268707905472212,
+        "bright_enough": true,
+        "dchi2": 13.955026684694705,
+        "n_sectors": 5,
+        "margin": 99.95267442704358,
+        "sigma_from_centroid": 13.079795586432764
+      }
+    ],
+    "detection_sigma": 10.672755085344097,
+    "best_neighbour": {
+      "source_id": "5003812860356049408",
+      "sep_arcsec": 69.74355986319557,
+      "east": -48.41369766988555,
+      "north": -50.202370664342766,
+      "g_mag": 16.559492,
+      "dmag": 2.580437999999999,
+      "needed_depth": 0.025268707905472212,
+      "bright_enough": true,
+      "dchi2": 13.955026684694705,
+      "n_sectors": 5,
+      "margin": 99.95267442704358,
+      "sigma_from_centroid": 13.079795586432764
+    },
+    "best_is_target": true
+  },
+  "verdict": {
+    "label": "SURVIVES",
+    "failed": [],
+    "reasons": [],
+    "cautions": [],
+    "passed": [
+      "alternate dips match (3872 vs 2635 ppm, 1.8 sigma apart)",
+      "the missing light is centred on the target (11 sigma in the images, measured 5.1\" +/- 4.2\" from it); every other Gaia star bright enough to cause the dip fits worse",
+      "the companion measures under 0.21 Jupiter radii (95% confidence), smaller than any star or brown dwarf, so it needs no mass test",
+      "no second dip half an orbit later (157 +/- 354 ppm)",
+      "the dip's shape is compatible with this star's density (0.55 solar from the dip, 5.37 from catalogues, 1.3 sigma apart)",
+      "TRICERATOPS false-positive probability 0.02 +/- 0.00 (most likely explanation: planet on the target star)"
+    ],
+    "nature": null,
+    "on_target": true,
+    "fpp": 0.023946257208113313
+  },
+  "fpp": {
+    "TESS Input Catalog star": {
+      "fpp": 0.023946257208113313,
+      "fpp_std": 0.0007481943259487499,
+      "nfpp": 0.0,
+      "nfpp_std": 0.0,
+      "n_runs": 3,
+      "on_target": true,
+      "n_neighbours_considered": 0,
+      "scenarios": {
+        "TP": 0.8349965657927259,
+        "PTP": 0.14105717699916082,
+        "STP": 0.023832197331201333
+      },
+      "label": "likely planet",
+      "planet_probability": 0.9760537427918867,
+      "n_bins": 575,
+      "fold_scatter_ppm": 2920.720025801601,
+      "star_used": {
+        "mass": 0.424,
+        "rad": 0.429,
+        "teff": 3538.0
+      }
+    }
+  },
+  "converged_stage": {
+    "nsteps": 40000,
+    "nwalkers": 36,
+    "discard": 20000,
+    "group": "survey",
+    "field": "A",
+    "source": "results/sgc/candidates.json"
+  }
+}

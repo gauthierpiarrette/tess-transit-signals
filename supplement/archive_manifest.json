@@ -1,0 +1,215 @@
+{
+  "retrieved_utc": "2026-11-29T14:43:02.064408+00:00",
+  "products": [
+    {
+      "tic": 116156680,
+      "sector": 2,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0002/0000/0001/1615/6680/hlsp_qlp_tess_ffi_s0002-0000000116156680_tess_v01_llc.fits",
+      "path": "raw/TIC116156680/qlp_s0002.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0002/0000/0001/1615/6680/hlsp_qlp_tess_ffi_s0002-0000000116156680_tess_v01_llc.fits",
+      "sha256": "a01fef9095d8940d10651c97cf2e4e5c9549c49f649dbfd5a757254c311ba3ea",
+      "bytes": 80640
+    },
+    {
+      "tic": 116156680,
+      "sector": 29,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0029/0000/0001/1615/6680/hlsp_qlp_tess_ffi_s0029-0000000116156680_tess_v01_llc.fits",
+      "path": "raw/TIC116156680/qlp_s0029.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0029/0000/0001/1615/6680/hlsp_qlp_tess_ffi_s0029-0000000116156680_tess_v01_llc.fits",
+      "sha256": "2c2612307ca1bf3aa317876ee6c3b24f7e312d5f39c1a6e6115a15defcc7a680",
+      "bytes": 213120
+    },
+    {
+      "tic": 116156680,
+      "sector": 69,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0069/0000/0001/1615/6680/hlsp_qlp_tess_ffi_s0069-0000000116156680_tess_v01_llc.fits",
+      "path": "raw/TIC116156680/qlp_s0069.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0069/0000/0001/1615/6680/hlsp_qlp_tess_ffi_s0069-0000000116156680_tess_v01_llc.fits",
+      "sha256": "21f8938211b75fe7e757eb048fe332dde52f7b090693a2bb58de1554ae4a42da",
+      "bytes": 662400
+    },
+    {
+      "tic": 116156680,
+      "sector": 96,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0096/0000/0001/1615/6680/hlsp_qlp_tess_ffi_s0096-0000000116156680_tess_v01_llc.fits",
+      "path": "raw/TIC116156680/qlp_s0096.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0096/0000/0001/1615/6680/hlsp_qlp_tess_ffi_s0096-0000000116156680_tess_v01_llc.fits",
+      "sha256": "3d96d029cfcd4f5506e8d6f12e3e5eb1b2833640827f1fd12ee861359a312bc7",
+      "bytes": 659520
+    },
+    {
+      "tic": 116156680,
+      "sector": 105,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0105/0000/0001/1615/6680/hlsp_qlp_tess_ffi_s0105-0000000116156680_tess_v01_llc.fits",
+      "path": "raw/TIC116156680/qlp_s0105.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0105/0000/0001/1615/6680/hlsp_qlp_tess_ffi_s0105-0000000116156680_tess_v01_llc.fits",
+      "sha256": "97f57646e1bac5d3a66dc92a213d8a8e173a5d0536dab4eae5009648cd8ece46",
+      "bytes": 714240
+    },
+    {
+      "tic": 116156680,
+      "sector": 2,
+      "source": "TESS-SPOC (1800 s)",
+      "uri": "mast:HLSP/tess-spoc/s0002/target/0000/0001/1615/6680/hlsp_tess-spoc_tess_phot_0000000116156680-s0002_tess_v1_lc.fits",
+      "path": "raw/TIC116156680/spoc_s0002.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0002/target/0000/0001/1615/6680/hlsp_tess-spoc_tess_phot_0000000116156680-s0002_tess_v1_lc.fits",
+      "sha256": "9ec7b07f61660ba328794970c59ea0320187a0f16ec85ebcc1775bc2f128d9d0",
+      "bytes": 161280
+    },
+    {
+      "tic": 116156680,
+      "sector": 29,
+      "source": "TESS-SPOC (600 s)",
+      "uri": "mast:HLSP/tess-spoc/s0029/target/0000/0001/1615/6680/hlsp_tess-spoc_tess_phot_0000000116156680-s0029_tess_v1_lc.fits",
+      "path": "raw/TIC116156680/spoc_s0029.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0029/target/0000/0001/1615/6680/hlsp_tess-spoc_tess_phot_0000000116156680-s0029_tess_v1_lc.fits",
+      "sha256": "174579d1b41512a75f6d3f505c0ca3aaa74e879129a05642501d4d436da9cc58",
+      "bytes": 406080
+    },
+    {
+      "tic": 116156680,
+      "sector": 69,
+      "source": "TESS-SPOC (200 s)",
+      "uri": "mast:HLSP/tess-spoc/s0069/target/0000/0001/1615/6680/hlsp_tess-spoc_tess_phot_0000000116156680-s0069_tess_v1_lc.fits",
+      "path": "raw/TIC116156680/spoc_s0069.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0069/target/0000/0001/1615/6680/hlsp_tess-spoc_tess_phot_0000000116156680-s0069_tess_v1_lc.fits",
+      "sha256": "11a2ddbf118958b3afcf1a259d0c682f909a23b54d191e6f871f1848917716b9",
+      "bytes": 1143360
+    },
+    {
+      "tic": 197831112,
+      "sector": 2,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0002/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0002-0000000197831112_tess_v01_llc.fits",
+      "path": "raw/TIC197831112/qlp_s0002.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0002/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0002-0000000197831112_tess_v01_llc.fits",
+      "sha256": "5679b7d254783e9f1abda56980cd7b1838cda7f680c8b39750bc179969cdcf1f",
+      "bytes": 80640
+    },
+    {
+      "tic": 197831112,
+      "sector": 4,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0004/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0004-0000000197831112_tess_v01_llc.fits",
+      "path": "raw/TIC197831112/qlp_s0004.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0004/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0004-0000000197831112_tess_v01_llc.fits",
+      "sha256": "c2c13a488e1f435c98ddad19f7090bd9471d091f396013c90812f3c2869dadc8",
+      "bytes": 69120
+    },
+    {
+      "tic": 197831112,
+      "sector": 29,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0029/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0029-0000000197831112_tess_v01_llc.fits",
+      "path": "raw/TIC197831112/qlp_s0029.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0029/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0029-0000000197831112_tess_v01_llc.fits",
+      "sha256": "17c99f37ecb956038c8c86bf1a9682b24eb19c4951d675be3dc9c3add32943da",
+      "bytes": 213120
+    },
+    {
+      "tic": 197831112,
+      "sector": 30,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0030/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0030-0000000197831112_tess_v01_llc.fits",
+      "path": "raw/TIC197831112/qlp_s0030.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0030/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0030-0000000197831112_tess_v01_llc.fits",
+      "sha256": "8ee82ccdec90875f4bea7f3f17341ff5d96b9931995e278e8aa5033ab8d65aa4",
+      "bytes": 221760
+    },
+    {
+      "tic": 197831112,
+      "sector": 31,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0031/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0031-0000000197831112_tess_v01_llc.fits",
+      "path": "raw/TIC197831112/qlp_s0031.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0031/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0031-0000000197831112_tess_v01_llc.fits",
+      "sha256": "37b84e703a99fcd635a4988acabb8533540c7c72d585b71744293c44c097090e",
+      "bytes": 204480
+    },
+    {
+      "tic": 197831112,
+      "sector": 69,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0069/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0069-0000000197831112_tess_v01_llc.fits",
+      "path": "raw/TIC197831112/qlp_s0069.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0069/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0069-0000000197831112_tess_v01_llc.fits",
+      "sha256": "f9816ecb338d52ce5c396f2f4309ee5da75bdeffc399e3783b202523804fbbb3",
+      "bytes": 662400
+    },
+    {
+      "tic": 197831112,
+      "sector": 96,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0096/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0096-0000000197831112_tess_v01_llc.fits",
+      "path": "raw/TIC197831112/qlp_s0096.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0096/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0096-0000000197831112_tess_v01_llc.fits",
+      "sha256": "cbcb3e726d1800a9547128b7b8253956b4aa2c3f9c7b1417bfdba927eb9972ea",
+      "bytes": 659520
+    },
+    {
+      "tic": 197831112,
+      "sector": 97,
+      "source": "QLP",
+      "uri": "mast:HLSP/qlp/s0097/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0097-0000000197831112_tess_v01_llc.fits",
+      "path": "raw/TIC197831112/qlp_s0097.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0097/0000/0001/9783/1112/hlsp_qlp_tess_ffi_s0097-0000000197831112_tess_v01_llc.fits",
+      "sha256": "14fdee80d85a70b04b669f73b082c7de8c7475e4bd0fc8a6d4065e3e55217d9c",
+      "bytes": 1388160
+    },
+    {
+      "tic": 197831112,
+      "sector": 2,
+      "source": "TESS-SPOC (1800 s)",
+      "uri": "mast:HLSP/tess-spoc/s0002/target/0000/0001/9783/1112/hlsp_tess-spoc_tess_phot_0000000197831112-s0002_tess_v1_lc.fits",
+      "path": "raw/TIC197831112/spoc_s0002.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0002/target/0000/0001/9783/1112/hlsp_tess-spoc_tess_phot_0000000197831112-s0002_tess_v1_lc.fits",
+      "sha256": "a0a9c2bedd12c6de77b902ff36edd4b956bd1f0425adaf9879020798d0e7c2c0",
+      "bytes": 161280
+    },
+    {
+      "tic": 197831112,
+      "sector": 4,
+      "source": "TESS-SPOC (1800 s)",
+      "uri": "mast:HLSP/tess-spoc/s0004/target/0000/0001/9783/1112/hlsp_tess-spoc_tess_phot_0000000197831112-s0004_tess_v1_lc.fits",
+      "path": "raw/TIC197831112/spoc_s0004.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0004/target/0000/0001/9783/1112/hlsp_tess-spoc_tess_phot_0000000197831112-s0004_tess_v1_lc.fits",
+      "sha256": "2ece0f5f6eea6069fa5f3683017dee0125a7ce881880cdca569c15b8db49955e",
+      "bytes": 155520
+    },
+    {
+      "tic": 197831112,
+      "sector": 29,
+      "source": "TESS-SPOC (600 s)",
+      "uri": "mast:HLSP/tess-spoc/s0029/target/0000/0001/9783/1112/hlsp_tess-spoc_tess_phot_0000000197831112-s0029_tess_v1_lc.fits",
+      "path": "raw/TIC197831112/spoc_s0029.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0029/target/0000/0001/9783/1112/hlsp_tess-spoc_tess_phot_0000000197831112-s0029_tess_v1_lc.fits",
+      "sha256": "785cb44ad9b264f6f3c6ad37c2e295ad7edc54fb223f9d59da82264e912e065f",
+      "bytes": 406080
+    },
+    {
+      "tic": 197831112,
+      "sector": 30,
+      "source": "TESS-SPOC (600 s)",
+      "uri": "mast:HLSP/tess-spoc/s0030/target/0000/0001/9783/1112/hlsp_tess-spoc_tess_phot_0000000197831112-s0030_tess_v1_lc.fits",
+      "path": "raw/TIC197831112/spoc_s0030.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0030/target/0000/0001/9783/1112/hlsp_tess-spoc_tess_phot_0000000197831112-s0030_tess_v1_lc.fits",
+      "sha256": "77e575b17e9eb8685bfa1f8fba31b8a370c8d3980132f4a1455b72fdfb49c27d",
+      "bytes": 423360
+    },
+    {
+      "tic": 197831112,
+      "sector": 31,
+      "source": "TESS-SPOC (600 s)",
+      "uri": "mast:HLSP/tess-spoc/s0031/target/0000/0001/9783/1112/hlsp_tess-spoc_tess_phot_0000000197831112-s0031_tess_v1_lc.fits",
+      "path": "raw/TIC197831112/spoc_s0031.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0031/target/0000/0001/9783/1112/hlsp_tess-spoc_tess_phot_0000000197831112-s0031_tess_v1_lc.fits",
+      "sha256": "07fbc46f17e30f694792bd5212c6ec90da761bc12aa498b7aa93bc17d2f3b1e3",
+      "bytes": 397440
+    }
+  ]
+}

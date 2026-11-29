@@ -1,0 +1,33 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+
+# Generated verification, figure, refit and LaTeX outputs
+/build/
+/reproduced/
+/refit_output/
+/supplement/reproduced/
+/supplement/refit_output/
+/supplement/report.pdf
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Local settings and credentials must not enter the release
+.env
+.env.*
+!.env.example
+.claude/
+.codex/
+.idea/
+.vscode/

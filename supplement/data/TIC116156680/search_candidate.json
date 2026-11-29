@@ -1,0 +1,193 @@
+{
+  "tic": 116156680,
+  "ra": 7.61186700657,
+  "dec": -37.33745173017,
+  "tmag": 12.866,
+  "teff": 3538.0,
+  "rad": 0.429,
+  "mass": 0.424,
+  "dist": 80.1645,
+  "sectors": [
+    2,
+    29,
+    69,
+    96,
+    105
+  ],
+  "download_failures": 0,
+  "n_points": 11821,
+  "baseline_days": 2877.2,
+  "obs_days": 96.0,
+  "noise_ppm": 2330.0,
+  "pmin": 0.5,
+  "pmax": 30.0,
+  "n_coarse": 4681,
+  "n_periods": 430663,
+  "snr_floor": 2.897695776362743,
+  "snr_scatter": 0.6771590704087574,
+  "period": 11.46734877,
+  "t0": 1364.25882365,
+  "duration": 0.09625043,
+  "depth": 0.00229484,
+  "bls_snr": 8.56194594,
+  "sde": 7.32824041,
+  "coarse_period": 11.46730501,
+  "depth_ppm": 2294.83517754,
+  "q": 0.00839343,
+  "sec_sigma": 3.31430776,
+  "sec_depth_ppm": 870.22282563,
+  "sec_phase": 0.43396226,
+  "pos_sigma": 3.40830006,
+  "snr": 8.74004888,
+  "snr_white": 8.74004888,
+  "red_noise_ratio": 0.98868979,
+  "n_transits": 9,
+  "max_event_frac": 0.28324518,
+  "snr_without_best": 7.64535457,
+  "concentration_z": 0.2936924,
+  "frac_dips": 1.0,
+  "depth_chi2": 1.22745156,
+  "n_edge": 0,
+  "edge_frac": 0.0,
+  "snr_without_edge": 8.74004888,
+  "odd_even_sigma": 1.99357338,
+  "odd_depth_ppm": 1796.37339542,
+  "even_depth_ppm": 2978.74001313,
+  "depth_small_ppm": 1737.51157121,
+  "depth_large_ppm": 2729.42515487,
+  "aperture_ratio": 1.57088171,
+  "aperture_sigma": 2.67129101,
+  "centroid_sigma": 1.11868347,
+  "centroid_shift_mpix": 0.26425293,
+  "source_dist_arcsec": 2.41817429,
+  "sine_vs_box": 0.02151033,
+  "rp_rjup": 0.19998182,
+  "rp_rearth": 2.24211452,
+  "dur_hours": 2.3100104,
+  "teq_k": 409.07051891,
+  "rp_max_rjup": 1.4,
+  "dur_ratio": 0.98607619,
+  "disposition": "PC",
+  "flags": [],
+  "other_periods": [
+    18.2816,
+    1.18861,
+    6.4709
+  ],
+  "detrend_window_days": 1.0,
+  "depth_masked_ppm": 2346.43125654,
+  "rp_rjup_masked": 0.20221747,
+  "rp_rearth_masked": 2.26717978,
+  "phase_amp_ppm": 334.2948068,
+  "phase_amp2_ppm": 407.10557218,
+  "phase_control_ppm": 503.23675801,
+  "binary_reasons": [],
+  "unconfirmed_reasons": [],
+  "seconds": 11.8,
+  "neighbours": [
+    {
+      "tic": 116157708,
+      "sep_arcsec": 134.1,
+      "tmag": 12.61,
+      "depth_ppm": -231.0,
+      "sigma": -1.2,
+      "flux_drop_ratio": -0.13
+    },
+    {
+      "tic": 116157706,
+      "sep_arcsec": 140.9,
+      "tmag": 11.23,
+      "depth_ppm": 32.0,
+      "sigma": 0.4,
+      "flux_drop_ratio": 0.06
+    }
+  ],
+  "novelty": {
+    "errors": [],
+    "notes": [],
+    "catalog_matches": [],
+    "vsx": [],
+    "simbad": [
+      {
+        "name": "UCAC4 264-000542",
+        "otype": "*",
+        "sep_arcsec": 134.1
+      },
+      {
+        "name": "TYC 6997-210-1",
+        "otype": "*",
+        "sep_arcsec": 140.9
+      },
+      {
+        "name": "NVSS J003038-372143",
+        "otype": "Rad",
+        "sep_arcsec": 161.8
+      },
+      {
+        "name": "2MASX J00301250-3720521",
+        "otype": "G",
+        "sep_arcsec": 175.6
+      }
+    ],
+    "gaia": {
+      "gaia_found": true,
+      "gaia_id": "5003812997795002752",
+      "ruwe": 1.0301753,
+      "non_single_star": 0,
+      "gaia_variable": "NOT_AVAILABLE",
+      "rv_error_kms": 1.6751537,
+      "rv_amplitude_kms": null,
+      "rv_epochs": 20,
+      "gaia_eb_on_target": false,
+      "n_neighbours": 13,
+      "n_threats": 3,
+      "threats": [
+        {
+          "sep_arcsec": 69.7,
+          "dmag": 2.48,
+          "needed_depth_pct": 20.9,
+          "gaia_eb_period": null
+        },
+        {
+          "sep_arcsec": 68.2,
+          "dmag": 3.06,
+          "needed_depth_pct": 31.3,
+          "gaia_eb_period": null
+        },
+        {
+          "sep_arcsec": 54.6,
+          "dmag": 5.23,
+          "needed_depth_pct": 90.3,
+          "gaia_eb_period": null
+        }
+      ]
+    },
+    "known_reasons": [],
+    "is_new": true
+  },
+  "twins": [],
+  "cautions": [
+    "3 neighbouring star(s) could produce this dip if eclipsing; the easiest, 69.7\" away, would need a 20.9% eclipse"
+  ],
+  "status": "new",
+  "tier": "B",
+  "sheet": "results/sgc/sheets/TIC116156680.png",
+  "stress": {
+    "verdict": "SURVIVES",
+    "nature": null,
+    "reasons": [],
+    "cautions": [],
+    "passed": [
+      "alternate dips match (3872 vs 2664 ppm, 1.8 sigma apart)",
+      "the missing light is centred on the target (11 sigma in the images, measured 3.8\" +/- 3.5\" from it); every other Gaia star bright enough to cause the dip fits worse",
+      "the companion measures under 0.21 Jupiter radii (95% confidence), smaller than any star or brown dwarf, so it needs no mass test",
+      "no second dip half an orbit later (140 +/- 356 ppm)",
+      "the dip's shape is compatible with this star's density (4.37 solar from the dip, 5.37 from catalogues, 0.2 sigma apart)",
+      "TRICERATOPS false-positive probability 0.03 +/- 0.00 (most likely explanation: planet on the target star)"
+    ],
+    "fpp": 0.02515145501429746,
+    "period": 11.467368799502704,
+    "report": "stress/TIC116156680.md",
+    "figure": "stress/TIC116156680.png"
+  }
+}

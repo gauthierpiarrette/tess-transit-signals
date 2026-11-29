@@ -1,0 +1,13 @@
+# Versions used for the local reproduction, 29 November 2026.
+numpy==2.5.5
+scipy==1.18.1
+astropy==8.0.3
+matplotlib==3.11.2
+pandas==3.1.1
+requests==2.34.2
+batman-package==2.5.3
+emcee==3.1.6
+pytest==9.2.0
+tess-point==0.9.5.post1
+# batman 2.5.3 imports distutils, provided by this setuptools release on Python 3.13.
+setuptools==80.10.2

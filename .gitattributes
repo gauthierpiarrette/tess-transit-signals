@@ -1,0 +1,5 @@
+# Preserve the exact bytes covered by the release manifests on every platform.
+* -text
+*.fits binary
+*.pdf binary
+*.png binary

@@ -1,0 +1,74 @@
+{
+  "prepared_utc": "2026-11-29T18:28:35.422799+00:00",
+  "scope": "Selected aggregate context from the wider survey, not a rerun of the survey or its controls.",
+  "survey": {
+    "stars_searched": 250381,
+    "signals_passing_vetting": 16,
+    "highest_internal_tier_count": 3,
+    "released_tics": [
+      116156680,
+      197831112
+    ],
+    "selection_reason": "Two members of the highest internal tier were chosen for a focused initial release. No calibrated ranking establishes these as uniquely the two most likely planets.",
+    "tier_basis": "Recurrence above the selected time-shifted controls and absence of the project recurrence, seed-stability or source-location flags. Rules were developed after inspecting data."
+  },
+  "fields_AB": {
+    "released_tic": 116156680,
+    "field": "A",
+    "minimum_events": 8,
+    "nominal_vetted": 105,
+    "nominal_passing": 7,
+    "nominal_failing": 98,
+    "inverted_vetted": 98,
+    "inverted_passing": 2,
+    "expected_false_alarms": 2.0416666666666665,
+    "expected_false_alarms_rounded": 2.0,
+    "model_upper95_false_alarms": 6.7280204399719885,
+    "model_upper95_rounded": 6.7,
+    "method": "Estimate N_fail * p/(1-p), where p=k/n is the passing fraction of vetted inverted controls. The upper estimate substitutes the one-sided 95% Poisson upper limit for k, as in the wider survey.",
+    "limitations": "Conditional on inverted controls representing nominal-search false alarms and their rejection rate. Not an individual target probability, a calibrated bound on contamination, or a count of astrophysical false positives."
+  },
+  "field_C": {
+    "released_tic": 197831112,
+    "nominal_Q": 2.982424234519276,
+    "minimum_Q_over_tested_durations": 2.7409173301206184,
+    "inverted_controls_nominal_exceedances": 8,
+    "inverted_controls_minimum_Q_exceedances": 9,
+    "inverted_controls_with_Q": 169,
+    "minimum_events": 8,
+    "limitations": "Empirical exceedance counts are not planet probabilities. Persistent eclipses or variability can have large recurrence statistics. The time-shifted comparison also depends on whether persistent signals are retained."
+  },
+  "provenance": [
+    {
+      "source": "paper/data/numbers.json",
+      "sha256": "dbd0bd28b86cc23fbdbd132f3f492fce024c8f391315f99c4a994d6a2bef59dc",
+      "fields": [
+        "sample.stars",
+        "survey.SURVIVES",
+        "evidence.tiers.1",
+        "null.groups.AB.classes.many"
+      ]
+    },
+    {
+      "source": "paper/tables/numbers.tex",
+      "sha256": "fea73dfcdf85b303213c973953ec9a17f494fdc257cb9a623a69e5a7e0230c9b",
+      "fields": [
+        "RelABNpc",
+        "RelABNfail",
+        "RelABNpass",
+        "RelABInvExpected",
+        "RelABInvUpper"
+      ]
+    },
+    {
+      "source": "data/TIC197831112/archived_ranking.json",
+      "sha256": "24046780061768f5acfe141f74e3071eee9260801fe215ce6e76f403d2146540",
+      "fields": [
+        "signal.tail",
+        "signal.robust_lo",
+        "signal.south.many",
+        "signal.south.many_robust"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite the preliminary report when using these data or analyses."
+type: dataset
+title: "Preliminary transit signals in archival TESS data for TIC 116156680 and TIC 197831112"
+authors:
+  - family-names: Piarrette
+    given-names: Gauthier
+    affiliation: University of Colorado Boulder
+version: "1.0"
+doi: "10.5281/zenodo.24662462"
+url: "https://github.com/gauthierpiarrette/tess-transit-signals"
+license: CC-BY-4.0
+keywords:
+  - TESS
+  - transit photometry
+  - exoplanet candidates
+  - reproducible research
+abstract: >-
+  Preliminary, unvalidated transit-like signals in archival TESS photometry of
+  TIC 116156680 and TIC 197831112. Includes the report, archived light curves,
+  selected diagnostics and reproducible photometric comparisons. Neither
+  signal is a confirmed planet. Original code is MIT-licensed; the original
+  report and derived data are CC BY 4.0. Third-party terms are preserved.
+  The author is a CU Boulder graduate student; this independent work received
+  no funding or university supervision. Copied Gaia catalogue values retain
+  their CC BY-NC 3.0 IGO terms.
+preferred-citation:
+  type: report
+  title: "Preliminary transit signals in archival TESS data for TIC 116156680 and TIC 197831112"
+  authors:
+    - family-names: Piarrette
+      given-names: Gauthier
+      affiliation: University of Colorado Boulder
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.24662462"
+  url: "https://zenodo.org/records/24662462"

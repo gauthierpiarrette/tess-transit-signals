@@ -1,0 +1,167 @@
+[
+  {
+    "tic": 116156680,
+    "gaia_dr3": "5003812997795002752",
+    "ra_deg": 7.61186700657,
+    "dec_deg": -37.33745173017,
+    "tmag": 12.866,
+    "teff_K": 3538.0,
+    "radius_solar": 0.429,
+    "mass_solar": 0.424,
+    "distance_pc": 80.1645,
+    "sectors": [
+      2,
+      29,
+      69,
+      96,
+      105
+    ],
+    "search_snr": 8.74004888,
+    "search_n_transits": 9,
+    "period_days": {
+      "median": 11.467416277552019,
+      "minus": 5.1479966808543054e-05,
+      "plus": 5.133089477205033e-05
+    },
+    "epoch_btjd": {
+      "median": 3199.0388274519632,
+      "minus": 0.003937950055842521,
+      "plus": 0.00426352190788748
+    },
+    "epoch_bjd_tdb": 2460199.038827452,
+    "duration_hours": {
+      "median": 2.224620888450813,
+      "minus": 0.22953268820892214,
+      "plus": 0.19321486434299473
+    },
+    "radius_ratio": {
+      "median": 0.04500235443077227,
+      "minus": 0.0035556123787443203,
+      "plus": 0.0037368912869834986
+    },
+    "nominal_k_squared_ppm": {
+      "median": 2025.2119043128641,
+      "minus": 307.37947758309747,
+      "plus": 350.3021688230019
+    },
+    "conditional_radius_earth": {
+      "median": 2.1062856965424217,
+      "minus": 0.16641652621351066,
+      "plus": 0.17490108610684763
+    },
+    "prior_rho_solar": 5.370243523698461,
+    "prior_ln_sigma": 0.3,
+    "spoc_depth_ppm": 2379.3050386755185,
+    "spoc_error_ppm": 331.8642235387829,
+    "spoc_depth_over_error": 7.169513523645805,
+    "qlp_matched_depth_ppm": 1996.6156498974763,
+    "qlp_matched_error_ppm": 365.9795650903412,
+    "spoc_sectors": [
+      2,
+      29,
+      69
+    ],
+    "reproduced_prior_chi2": 693.7557748970585,
+    "reproduced_prior_n_points": 647,
+    "prior_tau_steps": 108.59448536603651,
+    "prior_postburn_tau": 184.1714147139842,
+    "free_tau_steps": 2365.1661287003603,
+    "free_postburn_tau": 8.45606562571139,
+    "odd_even_sigma": 1.5557455623561367,
+    "secondary": {
+      "depth_ppm": 156.58769367561916,
+      "depth_err_ppm": 354.1367029268729,
+      "n": 378
+    },
+    "offset_arcsec": 5.063011077591786,
+    "offset_error_arcsec": 4.163257751144772,
+    "aperture_ratio": 1.57088171,
+    "aperture_difference_sigma": 2.67129101,
+    "source_fingerprint": "a882f422e29c"
+  },
+  {
+    "tic": 197831112,
+    "gaia_dr3": "4729657951027338112",
+    "ra_deg": 54.2616274303,
+    "dec_deg": -57.47490707593,
+    "tmag": 12.976,
+    "teff_K": 3538.0,
+    "radius_solar": 0.557,
+    "mass_solar": 0.552,
+    "distance_pc": 116.395,
+    "sectors": [
+      2,
+      4,
+      29,
+      30,
+      31,
+      69,
+      96,
+      97
+    ],
+    "search_snr": 10.2667005,
+    "search_n_transits": 31,
+    "period_days": {
+      "median": 5.118504528543369,
+      "minus": 1.2349953725454554e-05,
+      "plus": 1.3795662717086543e-05
+    },
+    "epoch_btjd": {
+      "median": 3185.959677457563,
+      "minus": 0.0025297807010247197,
+      "plus": 0.0023763921208228567
+    },
+    "epoch_bjd_tdb": 2460185.9596774573,
+    "duration_hours": {
+      "median": 1.8602452356798553,
+      "minus": 0.11953089345527301,
+      "plus": 0.12221531229999227
+    },
+    "radius_ratio": {
+      "median": 0.037923472470648395,
+      "minus": 0.0025462843045010036,
+      "plus": 0.0026211656051118304
+    },
+    "nominal_k_squared_ppm": {
+      "median": 1438.189764232071,
+      "minus": 186.6443216884527,
+      "plus": 205.67791246236175
+    },
+    "conditional_radius_earth": {
+      "median": 2.3045601215270914,
+      "minus": 0.1547343870149307,
+      "plus": 0.15928482630735896
+    },
+    "prior_rho_solar": 3.1942837505286836,
+    "prior_ln_sigma": 0.3,
+    "spoc_depth_ppm": 1300.4614246250771,
+    "spoc_error_ppm": 166.0638804454573,
+    "spoc_depth_over_error": 7.831091391678072,
+    "qlp_matched_depth_ppm": 1236.500806793297,
+    "qlp_matched_error_ppm": 207.9816350203276,
+    "spoc_sectors": [
+      2,
+      4,
+      29,
+      30,
+      31
+    ],
+    "reproduced_prior_chi2": 1324.0815356689109,
+    "reproduced_prior_n_points": 1565,
+    "prior_tau_steps": 121.53998525333634,
+    "prior_postburn_tau": 164.5548990179015,
+    "free_tau_steps": 597.9133182467365,
+    "free_postburn_tau": 33.4496646748831,
+    "odd_even_sigma": 1.1026754389557745,
+    "secondary": {
+      "depth_ppm": -172.60461563284971,
+      "depth_err_ppm": 203.99259783664687,
+      "n": 1350
+    },
+    "offset_arcsec": 5.478669611007682,
+    "offset_error_arcsec": 2.90483478041815,
+    "aperture_ratio": 1.65877178,
+    "aperture_difference_sigma": 2.95252043,
+    "source_fingerprint": "a882f422e29c"
+  }
+]

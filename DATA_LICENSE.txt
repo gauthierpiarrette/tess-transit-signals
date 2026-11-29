@@ -1,0 +1,34 @@
+Original report, documentation, figures and derived data:
+Copyright 2026 Gauthier Piarrette.
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Original Python code and repository automation: MIT, see LICENSE.
+The root MIT license applies to code, not to the report or scientific data.
+
+Third-party data products retain their original terms and provenance.
+The QLP and TESS-SPOC FITS files are archived observations and reductions by
+their respective teams, not observations acquired by this report's author.
+Preserve their citations and dataset identifiers in any reuse:
+https://archive.stsci.edu/hlsp/qlp
+https://doi.org/10.17909/t9-r086-e880
+https://archive.stsci.edu/hlsp/tess-spoc
+https://doi.org/10.17909/t9-wpz1-8s54
+
+Catalogue metadata retain their original provenance and applicable terms.
+In particular, copied Gaia DR3 catalogue values (including host and neighbour
+fields in supplement/data/TIC*/ JSON records and catalogue fields in derived tables)
+retain the Gaia data terms: CC BY-NC 3.0 IGO. These values are not relicensed as
+CC BY 4.0 or MIT by their inclusion in this package. The CC BY 4.0 grant above
+covers the author's original contributions, not third-party catalogue content.
+Gaia data terms and credits:
+https://gaia.aip.de/metadata/gaiadr3/gaia_source/
+https://www.cosmos.esa.int/web/esdc/terms-and-conditions
+https://gaia.aip.de/cms/credit/
+
+MAST distinguishes public-domain mission data from HLSP products to which
+CC BY 4.0 applies; preserve the applicable product terms and creator credits:
+https://archive.stsci.edu/publishing/data-use
+Python dependencies are not redistributed and retain their own licenses.
+See supplement/LICENSE.txt and the report for further attribution.

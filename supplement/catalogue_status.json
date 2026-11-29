@@ -1,0 +1,24 @@
+[
+  {
+    "tic": 116156680,
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=116156680&json=",
+    "checked_utc": "2026-11-29T14:41:42.922203+00:00",
+    "tois": [],
+    "ctois": [],
+    "confirmed_planets": "",
+    "n_planet_parameters": 0,
+    "n_imaging": 0,
+    "n_time_series": 0
+  },
+  {
+    "tic": 197831112,
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=197831112&json=",
+    "checked_utc": "2026-11-29T14:42:57.091260+00:00",
+    "tois": [],
+    "ctois": [],
+    "confirmed_planets": "",
+    "n_planet_parameters": 0,
+    "n_imaging": 0,
+    "n_time_series": 0
+  }
+]
