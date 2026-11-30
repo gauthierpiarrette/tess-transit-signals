@@ -6,8 +6,8 @@ authors:
   - family-names: Piarrette
     given-names: Gauthier
     affiliation: University of Colorado Boulder
-version: "1.0"
-doi: "10.5281/zenodo.24662462"
+version: "1.1"
+doi: "10.5281/zenodo.24666130"
 url: "https://github.com/gauthierpiarrette/tess-transit-signals"
 license: CC-BY-4.0
 keywords:
@@ -32,6 +32,6 @@ preferred-citation:
       given-names: Gauthier
       affiliation: University of Colorado Boulder
   year: 2026
-  version: "1.0"
-  doi: "10.5281/zenodo.24662462"
-  url: "https://zenodo.org/records/24662462"
+  version: "1.1"
+  doi: "10.5281/zenodo.24666130"
+  url: "https://zenodo.org/records/24666130"

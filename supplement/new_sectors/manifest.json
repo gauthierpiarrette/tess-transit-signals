@@ -1,0 +1,270 @@
+{
+  "tic": 116156680,
+  "ra_deg": 7.611867,
+  "dec_deg": -37.3374517,
+  "quality_rule": "QUALITY == 0; finite TIME and all pixels; nonzero frame sum",
+  "sky_rule": "Per-frame median of pixels farther than 3.5 pixels from the fixed catalogue position",
+  "flux_unit": "electron / second",
+  "time_system": "BTJD = BJD_TDB - 2457000",
+  "products": [
+    {
+      "sector": 2,
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=7.611867&dec=-37.3374517&y=15&x=15&units=px&sector=2",
+      "fits_filename": "tess-s0002-2-3_7.611867_-37.337452_15x15_astrocut.fits",
+      "fits_sha256": "7bbfbeffcc694a9efcea5941f93c955f85b241d1a207e6c5eb2cd1e14d8d6953",
+      "download_zip_sha256": "1258cd6ad9af024bee8d9d6d39ae0d956af0796f0c2eb0d32d5863c0a43892af",
+      "retrieved_utc": "2026-11-30T00:10:40.474860+00:00",
+      "camera": 2,
+      "ccd": 3,
+      "fits_rows": 1245,
+      "selected_rows": 1196,
+      "btjd_first": 1354.1404426753588,
+      "btjd_last": 1381.4948531898858,
+      "target_pixel": [
+        7.514724018646072,
+        7.736951185659537
+      ],
+      "aperture_pixels": {
+        "1.5": 6,
+        "1.8": 10,
+        "2.2": 14
+      },
+      "sky_pixels": 188,
+      "extracted_file": "data/TIC116156680_s002_aperture.csv",
+      "extracted_sha256": "e4c37dcd66cc0460b9aa0db75ab4fc50a66446cedb730e8a797e14be14923ef3",
+      "ffi_type": "SPOC",
+      "astrocut_version": "1.5.1",
+      "fits_date": "2021-05-17",
+      "time_reference": {
+        "TIMESYS": "TDB",
+        "BJDREFI": 2457000,
+        "BJDREFF": 0.0,
+        "TIMEUNIT": "d"
+      },
+      "ffi_index_file": "data/TIC116156680_s002_ffi_files.csv",
+      "ffi_index_sha256": "9e85d135951e99a74f759907c02e781a1303d25a3d0cd3971fe2b89713879cce"
+    },
+    {
+      "sector": 29,
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=7.611867&dec=-37.3374517&y=15&x=15&units=px&sector=29",
+      "fits_filename": "tess-s0029-2-3_7.611867_-37.337452_15x15_astrocut.fits",
+      "fits_sha256": "557cb9c78b8564271c12c8ad0acda8b1c4fccdc136238461a92711ee3da5b051",
+      "download_zip_sha256": "bde6e19a5486b41295abbd1d589066b3fa9dbb6ec941801d495923f26fa500b0",
+      "retrieved_utc": "2026-11-30T00:10:42.578194+00:00",
+      "camera": 2,
+      "ccd": 3,
+      "fits_rows": 3635,
+      "selected_rows": 3572,
+      "btjd_first": 2088.2512213665264,
+      "btjd_last": 2114.432011790051,
+      "target_pixel": [
+        7.906454254340797,
+        7.885279395964378
+      ],
+      "aperture_pixels": {
+        "1.5": 8,
+        "1.8": 9,
+        "2.2": 16
+      },
+      "sky_pixels": 186,
+      "extracted_file": "data/TIC116156680_s029_aperture.csv",
+      "extracted_sha256": "3e1b2e33cfdf51f04d81881f38710d0532930a760004e576b411402018b1aeb8",
+      "ffi_type": "SPOC",
+      "astrocut_version": "1.5.1",
+      "fits_date": "2020-11-11",
+      "time_reference": {
+        "TIMESYS": "TDB",
+        "BJDREFI": 2457000,
+        "BJDREFF": 0.0,
+        "TIMEUNIT": "d"
+      },
+      "ffi_index_file": "data/TIC116156680_s029_ffi_files.csv",
+      "ffi_index_sha256": "a00cf23d35484c363ba86e67d7ea0bbf8fe3797b027679982bc7cde9afafc929"
+    },
+    {
+      "sector": 69,
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=7.611867&dec=-37.3374517&y=15&x=15&units=px&sector=69",
+      "fits_filename": "tess-s0069-2-3_7.611867_-37.337452_15x15_astrocut.fits",
+      "fits_sha256": "7f54c986ed5218391821d798b85d9caf4c8b5b3495ba27fe3946c114e91d3671",
+      "download_zip_sha256": "c19c67fd3fcf520165026fac97dec7d6b16c9c51c021f5aad1d90f000b281c0d",
+      "retrieved_utc": "2026-11-30T00:10:45.030796+00:00",
+      "camera": 2,
+      "ccd": 3,
+      "fits_rows": 10855,
+      "selected_rows": 9056,
+      "btjd_first": 3184.3617975641682,
+      "btjd_last": 3208.1420854562048,
+      "target_pixel": [
+        7.838923112662753,
+        7.746418932983751
+      ],
+      "aperture_pixels": {
+        "1.5": 7,
+        "1.8": 10,
+        "2.2": 15
+      },
+      "sky_pixels": 185,
+      "extracted_file": "data/TIC116156680_s069_aperture.csv",
+      "extracted_sha256": "5e8e27f3fd0293844dfa5477d449f4c67f1c434a4d7a01e312e8c825d40b7445",
+      "ffi_type": "SPOC",
+      "astrocut_version": "1.5.1",
+      "fits_date": "2023-10-18",
+      "time_reference": {
+        "TIMESYS": "TDB",
+        "BJDREFI": 2457000,
+        "BJDREFF": 0.0,
+        "TIMEUNIT": "d"
+      },
+      "ffi_index_file": "data/TIC116156680_s069_ffi_files.csv",
+      "ffi_index_sha256": "8681c2e9862617b8edb41e457b6c2d9bb81a8d56de0879e2cc5ff65478dd3289"
+    },
+    {
+      "sector": 96,
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=7.611867&dec=-37.3374517&y=15&x=15&units=px&sector=96",
+      "fits_filename": "tess-s0096-2-3_7.611867_-37.337452_15x15_astrocut.fits",
+      "fits_sha256": "fb5e621c3456d3a19267909b02aae2bc7ed59166f9d3c5bf89d5511be2228ce0",
+      "download_zip_sha256": "4e60fa1ad1c3fe2fe23722df82e8b432058568d26900892a212dd5a4408ad7ec",
+      "retrieved_utc": "2026-11-30T00:10:48.882890+00:00",
+      "camera": 2,
+      "ccd": 3,
+      "fits_rows": 10819,
+      "selected_rows": 9950,
+      "btjd_first": 3908.6285731830103,
+      "btjd_last": 3933.4482731348453,
+      "target_pixel": [
+        7.707087001775308,
+        7.896626230656841
+      ],
+      "aperture_pixels": {
+        "1.5": 7,
+        "1.8": 10,
+        "2.2": 15
+      },
+      "sky_pixels": 185,
+      "extracted_file": "data/TIC116156680_s096_aperture.csv",
+      "extracted_sha256": "6c05c1659b466b8efe19ec86aa8fa863803132c37f13281763b6ceb692cb089d",
+      "ffi_type": "SPOC",
+      "astrocut_version": "1.5.1",
+      "fits_date": "2025-09-24",
+      "time_reference": {
+        "TIMESYS": "TDB",
+        "BJDREFI": 2457000,
+        "BJDREFF": 0.0,
+        "TIMEUNIT": "d"
+      },
+      "ffi_index_file": "data/TIC116156680_s096_ffi_files.csv",
+      "ffi_index_sha256": "71b54bf70dcbedb12fa535573e31c6c4adb2e734cf7dd623755408ebc337361b"
+    },
+    {
+      "sector": 105,
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=7.611867&dec=-37.3374517&y=15&x=15&units=px&sector=105",
+      "fits_filename": "tess-s0105-3-1_7.611867_-37.337452_15x15_astrocut.fits",
+      "fits_sha256": "1d4584e1fbdcdfba8016643f8f1fe5911377964204b407c98cd317830f83b1c3",
+      "download_zip_sha256": "83c3c8254f926ecc1f516f5de2e31f24f3fa958c1af587a9c7af77eb3adf02c7",
+      "retrieved_utc": "2026-11-30T00:10:49.267998+00:00",
+      "camera": 3,
+      "ccd": 1,
+      "fits_rows": 11652,
+      "selected_rows": 9601,
+      "btjd_first": 4205.42081328419,
+      "btjd_last": 4233.003700931789,
+      "target_pixel": [
+        7.962393127060157,
+        7.148630592331102
+      ],
+      "aperture_pixels": {
+        "1.5": 8,
+        "1.8": 9,
+        "2.2": 16
+      },
+      "sky_pixels": 186,
+      "extracted_file": "data/TIC116156680_s105_aperture.csv",
+      "extracted_sha256": "8ff52d139c2ee1a632342be2ed1a2b0cf9fcb56d47c6b700d636ae0df8430fcc",
+      "ffi_type": "SPOC",
+      "astrocut_version": "1.5.1",
+      "fits_date": "2026-07-16",
+      "time_reference": {
+        "TIMESYS": "TDB",
+        "BJDREFI": 2457000,
+        "BJDREFF": 0.0,
+        "TIMEUNIT": "d"
+      },
+      "ffi_index_file": "data/TIC116156680_s105_ffi_files.csv",
+      "ffi_index_sha256": "071f2a71e5816107f149961f409c281f1d256db0f27863c50ec8a0a2c5df1cfa"
+    },
+    {
+      "sector": 106,
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=7.611867&dec=-37.3374517&y=15&x=15&units=px&sector=106",
+      "fits_filename": "tess-s0106-2-3_7.611867_-37.337452_15x15_astrocut.fits",
+      "fits_sha256": "d801d2b7a0b39410b3742b267585f471d99dd83a87c5139ae125eece1a891c80",
+      "download_zip_sha256": "327b90d5b9be208b94b0e7de67957d589dd6fd29646d6f9a3544ddcdf7a4fb4a",
+      "retrieved_utc": "2026-11-30T00:10:51.997344+00:00",
+      "camera": 2,
+      "ccd": 3,
+      "fits_rows": 10982,
+      "selected_rows": 9686,
+      "btjd_first": 4233.4346317359405,
+      "btjd_last": 4261.873725329699,
+      "target_pixel": [
+        7.815708465853865,
+        7.48047577028802
+      ],
+      "aperture_pixels": {
+        "1.5": 7,
+        "1.8": 10,
+        "2.2": 14
+      },
+      "sky_pixels": 188,
+      "extracted_file": "data/TIC116156680_s106_aperture.csv",
+      "extracted_sha256": "a74e2b24ba55022d3b16554fb2b44093489702d3d6d0c2a55eb15f5382435d38",
+      "ffi_type": "SPOC",
+      "astrocut_version": "1.5.1",
+      "fits_date": "2026-08-14",
+      "time_reference": {
+        "TIMESYS": "TDB",
+        "BJDREFI": 2457000,
+        "BJDREFF": 0.0,
+        "TIMEUNIT": "d"
+      },
+      "ffi_index_file": "data/TIC116156680_s106_ffi_files.csv",
+      "ffi_index_sha256": "e92db8666a44d45edbd85a2f57492c5b0b98365a6c0b73c0ce013e0c34060558"
+    },
+    {
+      "sector": 107,
+      "request_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=7.611867&dec=-37.3374517&y=15&x=15&units=px&sector=107",
+      "fits_filename": "tess-s0107-1-1_7.611867_-37.337452_15x15_astrocut.fits",
+      "fits_sha256": "77f505495278c2295f058ad4e7541845ecf2df70895411bb23b7a2e548e6a816",
+      "download_zip_sha256": "3fe711e901e271b65db16415b1e0b20b4e936259dccd59cd3a34d8a91f2ff5cb",
+      "retrieved_utc": "2026-11-30T00:10:55.919821+00:00",
+      "camera": 1,
+      "ccd": 1,
+      "fits_rows": 12123,
+      "selected_rows": 9857,
+      "btjd_first": 4262.095465254053,
+      "btjd_last": 4290.776900113142,
+      "target_pixel": [
+        7.89827129248304,
+        7.696535349923513
+      ],
+      "aperture_pixels": {
+        "1.5": 7,
+        "1.8": 10,
+        "2.2": 15
+      },
+      "sky_pixels": 185,
+      "extracted_file": "data/TIC116156680_s107_aperture.csv",
+      "extracted_sha256": "b8c10af154f8e676c6e4297d7e6a17486170cafe3e781dc441dc1e733e55d5b9",
+      "ffi_type": "SPOC",
+      "astrocut_version": "1.5.1",
+      "fits_date": "2026-09-23",
+      "time_reference": {
+        "TIMESYS": "TDB",
+        "BJDREFI": 2457000,
+        "BJDREFF": 0.0,
+        "TIMEUNIT": "d"
+      },
+      "ffi_index_file": "data/TIC116156680_s107_ffi_files.csv",
+      "ffi_index_sha256": "4564077c7f6d48339af1ac18d58a0e1fb93425a1e5bdd14f9d65bc3f4742cd73"
+    }
+  ]
+}

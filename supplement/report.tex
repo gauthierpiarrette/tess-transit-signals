@@ -9,9 +9,15 @@
 \setlength{\headheight}{14pt}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small Preliminary TESS transit signals}
-\fancyhead[R]{\small Piarrette | v1.0}
-\fancyfoot[L]{\footnotesize 29 November 2026 | Not peer reviewed}
+\fancyhead[R]{\small Piarrette | v1.1}
+\fancyfoot[L]{\footnotesize 30 November 2026 | Not peer reviewed}
 \fancyfoot[R]{\thepage}
+\fancypagestyle{plain}{%
+\fancyhf{}
+\fancyhead[L]{\small Preliminary TESS transit signals}
+\fancyhead[R]{\small Piarrette | v1.1}
+\fancyfoot[L]{\footnotesize 30 November 2026 | Not peer reviewed}
+\fancyfoot[R]{\thepage}}
 \newcommand{\ticA}{TIC 116156680}
 \newcommand{\ticB}{TIC 197831112}
 \begin{document}
@@ -19,13 +25,13 @@
 {\LARGE\bfseries Preliminary transit signals in archival TESS data for TIC 116156680 and TIC 197831112\par}
 \vspace{6pt}
 {\large Gauthier Piarrette}\par
-University of Colorado Boulder\hfill Version 1.0 | 29 November 2026\par
+University of Colorado Boulder\hfill Version 1.1 | 30 November 2026\par
 \href{mailto:gauthier.piarrette@colorado.edu}{gauthier.piarrette@colorado.edu}
 
-\textbf{Abstract.} Two periodic transit-like signals were identified in archival TESS Quick-Look Pipeline photometry of the cool dwarf stars \ticA{} and \ticB{}, at periods of approximately 11.4674 and 5.1185 days. Both signals are also measurable at fixed ephemerides in TESS-SPOC reductions of overlapping observations. Circular transit models with catalogue-based stellar-density priors imply radii of approximately 2.1 and 2.3 Earth radii, conditional on the dips occurring on the adopted host stars and on the assumed model. Combined pixel-source fits favor the target positions over the tested catalogued neighbors, but do not exclude unresolved blends. Low signal-to-noise, aperture dependence, model assumptions and the limited sampling of unconstrained transit geometries remain material limitations. This report provides target identifiers, ephemerides, a reproducible photometric comparison and selected archived diagnostics to enable independent assessment and follow-up. Neither signal is statistically validated or confirmed as a planet.
+\textbf{Abstract.} Two periodic transit-like signals were identified in archival TESS Quick-Look Pipeline photometry of the cool dwarf stars \ticA{} and \ticB{}, at periods of approximately 11.4674 and 5.1185 days. Both signals are also measurable at fixed ephemerides in TESS-SPOC reductions of overlapping observations. Added sectors 106 and 107 recover a dip for \ticA{} at the published timing, with an image-photometry depth of $2561\pm589$ ppm from three usable events. Circular transit models with catalogue-based stellar-density priors imply radii of approximately 2.1 and 2.3 Earth radii, conditional on the dips occurring on the adopted host stars and on the assumed model. Combined pixel-source fits favor the target positions over the tested catalogued neighbors, but do not exclude unresolved blends. Low signal-to-noise, aperture dependence, model assumptions and the limited sampling of unconstrained transit geometries remain material limitations. This report provides target identifiers, ephemerides, a reproducible photometric comparison and selected archived diagnostics to enable independent assessment and follow-up. Neither signal is statistically validated or confirmed as a planet.
 
 \section*{1. Targets and provisional parameters}
-The broader search used box-fitting least squares \cite{bls} on 250,381 stars and retained 16 signals after vetting. This report focuses on two of these signals, assessed using recurrence and source-location checks. The selection criteria were developed after inspecting the data and do not establish calibrated planet probabilities. Selection used all listed sectors, not unseen observations. Adopted stellar quantities from TIC v8.2 \cite{tic,tic82} are catalogue inputs, not new measurements. Aggregate selection and control counts are supplied in \texttt{survey\_context.json}.
+The broader search used box-fitting least squares \cite{bls} on 250,381 stars and retained 16 signals after vetting. This report focuses on two of these signals, assessed using recurrence and source-location checks. The selection criteria were developed after inspecting the data and do not establish calibrated planet probabilities. Selection used all original sectors listed in Section 2; the additional sectors in Section 5 were excluded from that analysis. Adopted stellar quantities from TIC v8.2 \cite{tic,tic82} are catalogue inputs, not new measurements. Aggregate selection and control counts are supplied in \texttt{survey\_context.json}.
 
 \begin{center}
 \small\renewcommand{\arraystretch}{1.17}
@@ -36,6 +42,7 @@ The broader search used box-fitting least squares \cite{bls} on 250,381 stars an
 \normalsize
 
 \newpage
+\thispagestyle{fancy}
 \section*{2. Observations and photometric comparison}
 \ticA{} uses QLP sectors 2, 29, 69, 96 and 105; \ticB{} uses sectors 2, 4, 29, 30, 31, 69, 96 and 97. The archival TESS-SPOC comparison covers sectors 2, 29 and 69 for the first target and 2, 4, 29, 30 and 31 for the second. These are separate reductions of the same TESS observations, not independent telescopes or independent photons \cite{qlp,spoc}.
 
@@ -47,6 +54,7 @@ The broader search used box-fitting least squares \cite{bls} on 250,381 stars an
 \normalsize
 
 \newpage
+\thispagestyle{fancy}
 \section*{3. Evidence and unresolved alternatives}
 \textbf{\ticA.} The saved search found nine events at S/N 8.7. The adopted TIC properties are consistent with a cool dwarf ($T_\mathrm{eff}=3538$ K, $R_\star=0.429\,R_\odot$, distance approximately 80 pc). Its identifier is Gaia DR3 5003812997795002752. The recalculated TESS-SPOC depth/error is about 7.2. The nominal image offset is $5.1\pm4.2$ arcsec, consistent with the target within the quoted model uncertainty. Five catalogued neighbors were explicitly fitted; a fainter potentially relevant Gaia source was not in those fits. Neither the finite neighbor list nor the positional agreement excludes an unresolved eclipsing system.
 
@@ -81,6 +89,7 @@ Gaia-neighbor injections classified on target & 0/30 & 0/18 \\
 \small Template and image-photometry diagnostics and sampling ratios are saved with the 40,000-step seed-7 runs. The additional phase dips and pixel injections use earlier analysis-stage ephemerides; injections also use the original search durations. The dips were selected by searching many phases and are not established secondary eclipses; their local depth errors do not account for that search. Injection counts are finite tests, not planet probabilities. Offset trials illustrate limited localization reliability.\normalsize
 
 \newpage
+\thispagestyle{fancy}
 \section*{4. Analysis assumptions and reproducibility limits}
 \textbf{Detection and detrending.} The saved search used QLP photometry \cite{qlp}, a 0.5--30-day period range, and the implementation included in the supplement. Nonzero quality flags were discarded. Short-cadence data were binned toward 10 minutes; gaps longer than half a day separated segments. A one-day running median removed slow trends, half a day was trimmed at segment ends, and upward outliers and isolated downward outliers were clipped. These choices can alter shallow astrophysical signals and must be tested in an independent reanalysis.
 
@@ -99,10 +108,40 @@ Each saved fit used 36 \texttt{emcee} walkers \cite{emcee}, 40,000 steps, a 20,0
 \textbf{Archived diagnostics.} The supplement preserves the image-source fits, aperture tests, recurrence summaries, catalog checks and model-based false-positive calculations produced during the broader project. These are selected results, not an independently reproduced population calibration. Archived software labels and TRICERATOPS outputs \cite{triceratops} do not establish planetary status. The present report makes no validated false-positive-probability claim and no companion-mass exclusion.
 
 \newpage
-\section*{5. Availability, status and attribution}
-\textbf{Data and code.} The accompanying \texttt{supporting\_material.zip} contains the supplement for this report. Record: \href{https://zenodo.org/records/24662462}{zenodo.org/records/24662462}; DOI: \href{https://doi.org/10.5281/zenodo.24662462}{10.5281/zenodo.24662462}. It contains 13 QLP and eight TESS-SPOC FITS light curves, archive URIs and hashes, both saved fit seeds, selected diagnostics, survey context, parameters, figure data, frozen code, environment versions, LaTeX source and reproduction instructions. The \texttt{newstars} source fingerprint is \texttt{a882f422e29c}, matching the saved fits. MAST products were retrieved on 29 November 2026 and retain their original provenance.
+\thispagestyle{fancy}
+\section*{5. Additional sectors for TIC 116156680 (v1.1)}
+After publication of v1.0 (29 November 2026; \href{https://doi.org/10.5281/zenodo.24662462}{doi:10.5281/zenodo.24662462}), calibrated TESScut images from sectors 106 and 107 were examined at its published ephemeris, $P=11.4674163$ days and $T_0=3199.03883$ BTJD. These July--September 2026 observations were excluded from the original analysis. This is a retrospective archival check, not a publicly preregistered experiment. No new fit or radius estimate is introduced; the earlier parameters remain unchanged.
 
-The offline reproduction recalculates the photometry, figure bins and fixed-ephemeris comparison, and verifies the saved density-prior model likelihoods against the downloaded data: 647 fit points with $\chi^2=693.755775$ for \ticA{}, and 1565 points with $\chi^2=1324.081536$ for \ticB{}. It does not rerun the full survey, MCMC, pixel-image analysis or false-positive calculations. The original pixel cutouts and historical posterior chains are not included. Image and control-pool claims therefore retain the limitations of the saved project outputs. A separate optional refit script uses the included light curves; rerunning the wider project diagnostics can require additional archive downloads and survey files.
+Photometry uses a 1.8-pixel circular aperture and the per-frame median sky beyond 3.5 pixels. Each event is fitted with a line plus a transit step. With $x=(t-T_c)/D$ and the original search duration $D=0.09625043$ days, the fitted core is $|x|<0.35$ and the baseline is $1<|x|<3.5$. Events require at least two core frames and three baseline frames on each side. Of five predicted events, one is in a gap and one lacks post-event baseline; three are usable:
+\begin{center}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Sector & Camera / CCD & Predicted midpoint (BTJD) & Depth (ppm) \\
+\midrule
+106 & 2 / 3 & 4242.57371 & $2063\pm936$ \\
+107 & 1 / 1 & 4265.50855 & $3360\pm1107$ \\
+107 & 1 / 1 & 4288.44338 & $2471\pm1038$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+The inverse-variance combination is $2561\pm589$ ppm (nominal depth/error 4.35), compared with $3099\pm358$ ppm for the same measurement in the original sectors. The latter error uses the larger of the formal error and shifted-control scatter; the two depths differ by $0.78\sigma$ under these assumptions. At 110 shifted phases, the new-sector depths have mean 21 ppm, robust scatter 525 ppm and maximum 1257 ppm. None exceeds the predicted-time depth or its depth/error ratio. These overlapping controls are not independent trials and do not calibrate an extreme-tail false-alarm probability.
+
+\begin{center}
+\includegraphics[width=\linewidth]{new_sectors/reference/new_sectors.pdf}
+\end{center}
+\small\textbf{Figure 2.} Accepted events folded at the published ephemeris, after subtraction of the same fitted local lines used for the depth measurements. Gray points are individual frames; blue points are 30-minute weighted means with nominal errors from per-event residual scatter. These display errors omit temporal correlation and baseline covariance. Shading marks the fitted core; the dashed line is the original-sector depth.\normalsize
+
+A separate extraction and fitting implementation reproduces the initial results from fresh downloads. Full linear-fit covariance gives $2561\pm588$ ppm. Exploratory time-correlated error checks at 20, 40 and 60 minutes do not increase the new-event errors when the white-noise errors are retained as a floor. Alternative 1.5/2.2-pixel apertures give depth/error ratios of 4.11/3.13; all leave-one-event-out ratios exceed 3.2 under the tested errors. Procedures, every control and input-image identifiers are supplied in \texttt{new\_sectors/}.
+
+This strengthens evidence for recurrence but does not identify the dimming star, exclude all instrumental effects, or validate a planet. The numerical checks are within the same project and do not constitute independent scientific validation. No additional analysis of \ticB{} is included.
+
+\newpage
+\thispagestyle{fancy}
+\section*{6. Availability, status and attribution}
+\textbf{Data and code.} The accompanying \texttt{supporting\_material.zip} contains the supplement for this report. Record: \href{https://zenodo.org/records/24666130}{zenodo.org/records/24666130}; DOI: \href{https://doi.org/10.5281/zenodo.24666130}{10.5281/zenodo.24666130}. It contains 13 QLP and eight TESS-SPOC FITS light curves, archive URIs and hashes, both saved fit seeds, selected diagnostics, survey context, parameters, figure data, frozen code, environment versions, LaTeX source and reproduction instructions. The \texttt{newstars} source fingerprint is \texttt{a882f422e29c}, matching the saved fits. The original MAST light curves were retrieved on 29 November 2026; the additional image retrievals are dated in their manifest. All retain their original provenance.
+
+The offline reproduction recalculates the photometry, figure bins and fixed-ephemeris comparison, and verifies the saved density-prior model likelihoods against the downloaded data: 647 fit points with $\chi^2=693.755775$ for \ticA{}, and 1565 points with $\chi^2=1324.081536$ for \ticB{}. It does not rerun the full survey, MCMC, pixel-image analysis or false-positive calculations. The original pixel cutouts and historical posterior chains are not included. The earlier image and survey control-pool claims retain the limitations of the saved project outputs. Version 1.1 adds extracted aperture photometry, input-image identifiers, retrieval hashes, all shifted controls and offline reproduction for Section 5. An optional script re-extracts those curves from public TESScut images; the full cutouts are not bundled. A separate optional refit script uses the included light curves; rerunning the wider project diagnostics can require additional archive downloads and survey files.
 
 \textbf{Catalogue status.} Saved checks dated 27 November 2026 found no matching entries in the searched TOI, CTOI, confirmed-planet, K2 and selected published candidate lists. A direct ExoFOP-TESS refresh on 29 November 2026 returned no TOI or CTOI entries for either target \cite{exofop}.
 
@@ -113,6 +152,7 @@ The offline reproduction recalculates the photometry, figure bins and fixed-ephe
 \textbf{Acknowledgments and terms.} NASA's Science Mission Directorate funds TESS \cite{tess}. We acknowledge the QLP team at MIT, the TESS-SPOC team, and MAST at STScI, operated by AURA through NASA contract NAS5-26555. This analysis uses ESA Gaia data processed by DPAC \cite{gaiamission,gaia}; national institutions participating in the Gaia Multilateral Agreement fund DPAC. This research has made use of the Exoplanet Follow-up Observation Program (ExoFOP; \href{https://doi.org/10.26134/ExoFOP5}{DOI: 10.26134/ExoFOP5}) website, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. The work used Astropy \cite{astropy}, TIC and the other cited software; the original pixel cutouts were obtained with TESScut/Astrocut \cite{tesscut}. Original text and derived analysis products are CC BY 4.0; original code is MIT. Copied Gaia catalogue values retain CC BY-NC 3.0 IGO terms; other third-party products retain their applicable terms. The supplement's license notice gives sources and scope.
 
 \newpage
+\thispagestyle{fancy}
 \begin{thebibliography}{15}\small\setlength{\itemsep}{2pt}
 \bibitem{bls} Kov\'acs, G., Zucker, S., \& Mazeh, T. (2002). A box-fitting algorithm in the search for periodic transits. \emph{A\&A}, 391, 369--377. \href{https://doi.org/10.1051/0004-6361:20020802}{doi:10.1051/0004-6361:20020802}.
 \bibitem{tic} Stassun, K. G., et al. (2019). The Revised TESS Input Catalog and Candidate Target List. \emph{AJ}, 158, 138. \href{https://doi.org/10.3847/1538-3881/ab3467}{doi:10.3847/1538-3881/ab3467}.

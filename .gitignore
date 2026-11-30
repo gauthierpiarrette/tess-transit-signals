@@ -31,3 +31,9 @@ __pycache__/
 .codex/
 .idea/
 .vscode/
+
+# Additional-sector outputs
+/reproduced_new_sectors/
+/reextracted/
+/supplement/reproduced_new_sectors/
+/supplement/reextracted/

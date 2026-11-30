@@ -47,3 +47,11 @@ jobs:
         run: |
           python supplement/reproduce.py --out build/reproduced
           python scripts/verify_repository.py --reproduced build/reproduced
+      - name: Reproduce and test the additional sectors
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python supplement/new_sectors/analyze.py --out build/new_sectors
+          python supplement/new_sectors/verify.py --reproduced build/new_sectors
+          python -m pytest supplement/new_sectors/test_analysis.py -q -p no:cacheprovider

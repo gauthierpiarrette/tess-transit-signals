@@ -8,7 +8,7 @@ The author is a CU Boulder graduate student. This work was carried out independe
 
 ## Read the report
 
-[Six-page report (PDF)](report/Piarrette_Two_TESS_Transit_Signals_v1.0.pdf) · [Zenodo record](https://zenodo.org/records/24662462) · [Detailed reproduction instructions](supplement/README.txt) · [Machine-readable parameters](supplement/derived/summary.json)
+[Seven-page report (PDF)](report/Piarrette_Two_TESS_Transit_Signals_v1.1.pdf) · [Zenodo record](https://zenodo.org/records/24666130) · [Detailed reproduction instructions](supplement/README.txt) · [Machine-readable parameters](supplement/derived/summary.json)
 
 | Target | Period | Conditional companion radius | QLP sectors |
 | --- | ---: | ---: | --- |
@@ -27,7 +27,7 @@ This focused release presents two signals from the 16 retained after vetting in 
 
 | Location | Contents |
 | --- | --- |
-| [report/](report/) | The six-page preliminary report |
+| [report/](report/) | The seven-page preliminary report |
 | [supplement/raw/](supplement/raw/) | 13 QLP and eight TESS-SPOC FITS light curves |
 | [supplement/data/](supplement/data/) | Saved fits for two seeds and selected earlier diagnostics |
 | [supplement/derived/](supplement/derived/) | Parameters, processed photometry, figure data and reduction comparisons |
@@ -35,8 +35,23 @@ This focused release presents two signals from the 16 retained after vetting in 
 | [supplement/archive_manifest.json](supplement/archive_manifest.json) | Archive product identifiers, retrieval time and file hashes |
 | [supplement/survey_context.json](supplement/survey_context.json) | Selection counts and relevant survey control results |
 | [supplement/report.tex](supplement/report.tex) | LaTeX source of the report |
+| [supplement/new_sectors/](supplement/new_sectors/) | Additional-sector aperture photometry, provenance, checks and reproduction |
 
-This repository contains the two-target release, with the supplement expanded for browsing. The accompanying [Zenodo record](https://zenodo.org/records/24662462) packages the same supplement as `supporting_material.zip`; that ZIP is not needed for the GitHub copy. The frozen analysis source fingerprint is preserved, and checksums cover the current release files. The larger survey's working manuscript, private correspondence and unrelated results are outside this release.
+This repository contains the two-target release, with the supplement expanded for browsing. The accompanying [Zenodo record](https://zenodo.org/records/24666130) packages the same supplement as `supporting_material.zip`; that ZIP is not needed for the GitHub copy. The frozen analysis source fingerprint is preserved, and checksums cover the current release files. The larger survey's working manuscript, private correspondence and unrelated results are outside this release.
+
+## Added in version 1.1
+
+A fixed-ephemeris check of TIC 116156680 in sectors 106 and 107 gives **2,561 +/- 589 ppm** from three usable events. The observations were excluded from v1.0. This supports recurrence, with source location and planetary status unresolved. The nominal depth/error ratio of 4.35 is not a calibrated false-alarm or planet probability.
+
+The [new analysis](supplement/new_sectors/README.txt) includes extracted aperture photometry, individual source-image identifiers, retrieval hashes, all phase controls and sensitivity checks. The report's new figure uses the same local baselines as the measured depths. The original transit fits, survey context and TIC 197831112 analysis are unchanged. [Version 1.0 remains available](https://doi.org/10.5281/zenodo.24662462).
+
+After installing the dependencies below, reproduce this addition from the repository root:
+
+```sh
+python supplement/new_sectors/analyze.py --out build/new_sectors
+python supplement/new_sectors/verify.py --reproduced build/new_sectors
+python -m pytest supplement/new_sectors/test_analysis.py -q -p no:cacheprovider
+```
 
 ## Reproduce the photometry
 
@@ -71,7 +86,7 @@ For questions or independent follow-up, contact **gauthier.piarrette@colorado.ed
 
 Please cite:
 
-> Piarrette, Gauthier (2026). *Preliminary transit signals in archival TESS data for TIC 116156680 and TIC 197831112*. Version 1.0, preliminary report. Zenodo. [doi:10.5281/zenodo.24662462](https://doi.org/10.5281/zenodo.24662462).
+> Piarrette, Gauthier (2026). *Preliminary transit signals in archival TESS data for TIC 116156680 and TIC 197831112*. Version 1.1, preliminary report. Zenodo. [doi:10.5281/zenodo.24666130](https://doi.org/10.5281/zenodo.24666130).
 
 [CITATION.cff](CITATION.cff) provides machine-readable citation information. Cite the exact version used. This preprint has not been accepted by a journal.
 

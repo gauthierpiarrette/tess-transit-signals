@@ -1,0 +1,138 @@
+{
+  "tic": 116156680,
+  "created_utc": "2026-11-29T23:06:50+00:00",
+  "code": "a882f422e29c",
+  "ephemeris": {
+    "period": 11.4674163,
+    "t0": 3199.03883,
+    "source": "published Table 1 posterior medians, Zenodo 10.5281/zenodo.24662462"
+  },
+  "duration_days": 0.09625043,
+  "aperture_pix": 1.8,
+  "sky_inner_pix": 3.5,
+  "sectors": {
+    "2": {
+      "camera": 2,
+      "ccd": 3,
+      "n_frames": 1196,
+      "btjd_first": 1354.1404426753588,
+      "btjd_last": 1381.4948531898858
+    },
+    "29": {
+      "camera": 2,
+      "ccd": 3,
+      "n_frames": 3572,
+      "btjd_first": 2088.2512213665264,
+      "btjd_last": 2114.432011790051
+    },
+    "69": {
+      "camera": 2,
+      "ccd": 3,
+      "n_frames": 9056,
+      "btjd_first": 3184.3617975641682,
+      "btjd_last": 3208.1420854562048
+    },
+    "96": {
+      "camera": 2,
+      "ccd": 3,
+      "n_frames": 9950,
+      "btjd_first": 3908.6285731830103,
+      "btjd_last": 3933.4482731348453
+    },
+    "105": {
+      "camera": 3,
+      "ccd": 1,
+      "n_frames": 9601,
+      "btjd_first": 4205.42081328419,
+      "btjd_last": 4233.003700931789
+    },
+    "106": {
+      "camera": 2,
+      "ccd": 3,
+      "n_frames": 9686,
+      "btjd_first": 4233.4346317359405,
+      "btjd_last": 4261.873725329699
+    },
+    "107": {
+      "camera": 1,
+      "ccd": 1,
+      "n_frames": 9857,
+      "btjd_first": 4262.095465254053,
+      "btjd_last": 4290.776900113142
+    }
+  },
+  "reproduction": {
+    "saved": {
+      "odd_ppm": 3872.2,
+      "odd_err_ppm": 518.8,
+      "even_ppm": 2635.0,
+      "even_err_ppm": 373.1,
+      "n_odd": 3,
+      "n_even": 7
+    },
+    "now": {
+      "odd_ppm": 3872.2483806204486,
+      "odd_err_ppm": 518.8230640170211,
+      "even_ppm": 2634.956061494593,
+      "even_err_ppm": 373.0858645054151,
+      "n_odd": 3,
+      "n_even": 7
+    }
+  },
+  "old": {
+    "sectors": [
+      2,
+      29,
+      69,
+      96,
+      105
+    ],
+    "n_transits": 10,
+    "depth_ppm": 3098.6207074224794,
+    "formal_err_ppm": 301.41246302995586,
+    "control_scatter_ppm": 358.415081999609,
+    "n_controls": 110,
+    "sigma_ppm": 358.415081999609
+  },
+  "new": {
+    "sectors": [
+      106,
+      107
+    ],
+    "n_transits": 3,
+    "transits": [
+      {
+        "sector": 106,
+        "epoch": 91,
+        "predicted_btjd": 4242.5737133,
+        "depth_ppm": 2063.4323763239536,
+        "err_ppm": 935.8803915989724
+      },
+      {
+        "sector": 107,
+        "epoch": 93,
+        "predicted_btjd": 4265.5085459,
+        "depth_ppm": 3360.379534586585,
+        "err_ppm": 1107.1949269166985
+      },
+      {
+        "sector": 107,
+        "epoch": 95,
+        "predicted_btjd": 4288.4433785,
+        "depth_ppm": 2470.6394463955316,
+        "err_ppm": 1037.5734752994035
+      }
+    ],
+    "depth_ppm": 2561.0238459271177,
+    "formal_err_ppm": 588.6076169247243,
+    "control_scatter_ppm": 525.4706788981422,
+    "n_controls": 110,
+    "sigma_ppm": 588.6076169247243,
+    "snr": 4.350986586459077,
+    "controls_at_or_above": 0
+  },
+  "shortfall_sigma": 0.7800929606196743,
+  "verdict": "seen",
+  "rule": "seen: new >= 3 sigma and within 2 sigma of old; contradicted: new < 2 sigma and > 3 sigma below old; else inconclusive",
+  "seconds": 53.7
+}

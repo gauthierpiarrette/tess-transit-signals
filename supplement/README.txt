@@ -1,9 +1,9 @@
 PRELIMINARY TRANSIT SIGNALS: TIC 116156680 AND TIC 197831112
 Gauthier Piarrette | University of Colorado Boulder
 Contact: gauthier.piarrette@colorado.edu
-Version 1.0 | prepared 29 November 2026
-Report DOI: 10.5281/zenodo.24662462
-Record: https://zenodo.org/records/24662462
+Version 1.1 | prepared 30 November 2026
+Report DOI: 10.5281/zenodo.24666130
+Record: https://zenodo.org/records/24666130
 
 AUTHOR STATUS
 The author is a CU Boulder graduate student. This work was carried out
@@ -196,7 +196,7 @@ Administration under the Exoplanet Exploration Program.
 
 For this preliminary analysis, cite Gauthier Piarrette (2026), Preliminary
 transit signals in archival TESS data for TIC 116156680 and TIC 197831112,
-version 1.0, Zenodo, https://doi.org/10.5281/zenodo.24662462.
+version 1.1, Zenodo, https://doi.org/10.5281/zenodo.24666130.
 Cite the exact version when reporting corrections.
 
 PACKAGING
@@ -204,3 +204,14 @@ In the GitHub repository these files are expanded under supplement/. The
 Zenodo record contains the same files in supporting_material.zip.
 Extract that ZIP before running the supplement commands above. Git is not
 required for the supplement or for verification of a GitHub Download ZIP.
+
+VERSION 1.1 ADDITION
+Section 5 adds a fixed-ephemeris check of TIC 116156680 in sectors 106 and 107.
+See new_sectors/README.txt for extracted aperture photometry, source FFI names,
+retrieval hashes, all phase controls, covariance and sensitivity checks, and
+offline reproduction. The original transit fits and survey data are unchanged.
+Run from this supplement directory:
+  python new_sectors/analyze.py --out reproduced_new_sectors
+  python new_sectors/verify.py --reproduced reproduced_new_sectors
+  python -m pytest new_sectors/test_analysis.py -q -p no:cacheprovider
+The original v1.0 remains at https://doi.org/10.5281/zenodo.24662462.

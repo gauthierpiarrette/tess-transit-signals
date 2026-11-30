@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "SHA256SUMS.txt"
 ROOT_FILES = {"README.md", "CITATION.cff", "LICENSE", "DATA_LICENSE.txt", "requirements.txt", ".gitignore", ".gitattributes", "SHA256SUMS.txt"}
 CODE_FILES = {"scripts/verify_repository.py", ".github/workflows/verify.yml"}
-REPORT = "report/Piarrette_Two_TESS_Transit_Signals_v1.0.pdf"
+REPORT = "report/Piarrette_Two_TESS_Transit_Signals_v1.1.pdf"
 PRIVATE_NAMES = {".env", ".aws", ".ssh", "credentials", "AFTER_PUBLICATION.txt", "ZENODO_UPLOAD.txt", "ZENODO_METADATA.json", "VALIDATION.txt"}
 SECRET_PATTERNS = {
     "private key": re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----"),
@@ -43,7 +43,8 @@ def inventory() -> list[str]:
                                 cwd=ROOT, check=True, capture_output=True)
         return sorted(set(result.stdout.decode().rstrip("\0").split("\0")))
     ignored_dirs = {".git", ".venv", "venv", "__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache"}
-    generated_dirs = {"build", "reproduced", "refit_output", "supplement/reproduced", "supplement/refit_output"}
+    generated_dirs = {"build", "reproduced", "refit_output", "supplement/reproduced", "supplement/refit_output",
+                      "reproduced_new_sectors", "reextracted", "supplement/reproduced_new_sectors", "supplement/reextracted"}
     ignored_suffixes = (".pyc", ".pyo", ".aux", ".log", ".out", ".fls", ".fdb_latexmk", ".synctex.gz")
     files = []
     for directory, dirs, names in os.walk(ROOT):
